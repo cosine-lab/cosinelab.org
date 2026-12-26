@@ -123,7 +123,7 @@ unsafe: true
     <div class="member-info">
       <h3>Mason Lu</h3>
 
-      <p><strong>Co-advised with:</strong> Dr. Erika Gallegos (Miller)</p>
+      <p><strong>Co-advised with:</strong> <a href="https://www.engr.colostate.edu/se/erika-gallegos/" target="_blank" rel="noopener">Dr. Erika Gallegos (Miller)</a></p>
 
       <p><strong>Education:</strong></p>
       <ul class="member-edu-list">
@@ -162,7 +162,7 @@ unsafe: true
     <div class="member-info">
       <h3>Albert Tran</h3>
 
-      <p><strong>Co-advised with:</strong> Dr. Debasish Jana</p>
+      <p><strong>Co-advised with:</strong> <a href="https://www.engr.colostate.edu/ce/people/debasish-jana/" target="_blank" rel="noopener">Dr. Debasish Jana</a></p>
 
       <p><strong>Education:</strong></p>
       <ul class="member-edu-list">
