@@ -15,6 +15,6 @@ of his accomplishments and look forward to seeing his
 continued growth and contributions to the research community.
 
 Read more about Ji and his achievement in the
-[CSU Systems Engineering Department's featured news article](https://www.engr.colostate.edu/se/2026/08/11/systems-engineering-student-feature-ji-qi-receives-shrake-culler-scholarship/).
+[<u>CSU Systems Engineering Department's featured news article</u>](https://www.engr.colostate.edu/se/2026/08/11/systems-engineering-student-feature-ji-qi-receives-shrake-culler-scholarship/).
 
 **Congratulations, Ji! Keep up the great work! 🌟**
